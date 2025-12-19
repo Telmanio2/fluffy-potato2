@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/Telmanio2/fluffy-potato2",
+  "homepage": "https://Telmanio2.github.io/fluffy-potato2",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
