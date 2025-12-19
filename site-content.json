@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "site_name": "neTelman Portfolio",
+    "site_year": "2025",
+    "version": "1.0",
+    "language": "ru",
+    "description": "Портфолио neTelman — нечастичный подход к видео, разработке и дизайну: без лишнего официоза, с живым общением и понятным результатом."
+  },
+  "navigation": {
+    "logo": {
+      "main": "neTelman",
+      "subtext": "nePortfolio"
+    },
+    "nav_items": [
+      {
+        "id": "intro",
+        "label": "не Инфо",
+        "mobile_label": "не Обо мне"
+      },
+      {
+        "id": "video",
+        "label": "не Видео",
+        "mobile_label": "не Видео"
+      },
+      {
+        "id": "dev",
+        "label": "не Код",
+        "mobile_label": "не Разработка"
+      },
+      {
+        "id": "design",
+        "label": "не Дизайн",
+        "mobile_label": "не Дизайн"
+      },
+      {
+        "id": "contact",
+        "label": "не Контакты",
+        "mobile_label": "не Контакты"
+      }
+    ],
+    "cta_button": "не Стесняться"
+  },
+  "hero": {
+    "badge": "ne Portfolio • 2025",
+    "main_title": "neТельман",
+    "subtitle_text": "не Видео • не Разработка • не Дизайн",
+    "subtitle_icons_label": "Video, Code, Design icons",
+    "description": "Помогаю брендам, экспертам и проектам: собираю сайты, монтирую видео и оформляю визуал так, чтобы по вам не проходили мимо.",
+    "cta_text": "не Подробности"
+  },
+  "intro": {
+    "label": "не биография",
+    "title": "Отрицание как стиль",
+    "title_strikethrough": "Отрицание",
+    "paragraphs": [
+      {
+        "text": "neТельман — это неслучайный хаос. Меня зовут Тельман, я занимаюсь видео, разработкой и дизайном и собрал это в один аккуратный сервис без лишнего официоза.",
+        "initial_letter": "n"
+      },
+      {
+        "text": "Я не частичный специалист: закрываю монтаж, код и дизайн, чтобы у вас был один человек, который понимает проект целиком и говорит с вами по-человечески.",
+        "highlights": [
+          "не частичный специалист",
+          "монтаж",
+          "код",
+          "дизайн"
+        ]
+      }
+    ]
+  },
+  "video": {
+    "section_id": "video",
+    "badge": "nePRODUCTION",
+    "title": "не Сырой видеомонтаж",
+    "description": "Делаю монтаж для YouTube, Shorts и Reels: структура, динамика и аккуратный звук, чтобы ролики досматривали, подписывались и переходили по ссылкам.",
+    "services": [
+      {
+        "title": "Shorts & Reels",
+        "description": "Вертикальные ролики под ленту и рекомендации: быстрый темп, понятные мысли, субтитры и акценты, чтобы видео не пролистывали."
+      },
+      {
+        "title": "YouTube",
+        "description": "Длинные ролики с внятной структурой: ритм, врезки, графика и логика повествования, чтобы зритель оставался до конца выпуска."
+      },
+      {
+        "title": "Sound Design",
+        "description": "Музыка, паузы и звуковые акценты, которые поддерживают историю и эмоцию, а не мешают им."
+      }
+    ]
+  },
+  "dev": {
+    "section_id": "dev",
+    "badge": "neDEVELOPMENT",
+    "title": "не Сырые сайты и боты",
+    "description": "Собираю рабочие сайты, мини-приложения и ботов без лишней сложности. Не частичные решения, а законченная механика под вашу задачу.",
+    "services": [
+      {
+        "number": "01",
+        "title": "Telegram Mini Apps",
+        "description": "Мини-приложения внутри Telegram: заявки, квизы, личные кабинеты и сервисы в одном привычном интерфейсе."
+      },
+      {
+        "number": "02",
+        "title": "Websites",
+        "description": "Сайты на Tilda, React или HTML/CSS, которые ясно объясняют, кто вы, что делаете и куда человеку нажать дальше."
+      },
+      {
+        "number": "03",
+        "title": "Automation",
+        "description": "Боты и простые автоматизации, которые берут на себя рутину: ответы на типовые вопросы, напоминания, рассылки."
+      }
+    ]
+  },
+  "design": {
+    "section_id": "design",
+    "badge": "neDESIGN",
+    "title": "не Сухой графический дизайн",
+    "description": "Создаю обложки, логотипы и карточки товаров в стиле «не сухой, не случайный дизайн» — визуал, который узнают, запоминают и по которому кликают.",
+    "impact_chart": {
+      "section_title": "Сила neДизайна",
+      "section_description": "Влияние моего \"не дизайна\" на реальные метрики.",
+      "buttons": [
+        {
+          "id": "ctr",
+          "label": "CTR"
+        },
+        {
+          "id": "sales",
+          "label": "Продажи"
+        }
+      ],
+      "metrics": {
+        "ctr": {
+          "standard": 1.2,
+          "premium": 5.8,
+          "standard_label": "Обычный",
+          "premium_label": "neTelman",
+          "label": "CTR (%)"
+        },
+        "sales": {
+          "standard": 12,
+          "premium": 45,
+          "standard_label": "Обычный",
+          "premium_label": "neTelman",
+          "label": "Sales Growth (%)"
+        }
+      },
+      "impact_label": "neIMPACT"
+    }
+  },
+  "tech_impact": {
+    "badge": "neWHY ME?",
+    "title": "не Частичный подход",
+    "description_1": "Вместо набора разрозненных подрядчиков — один человек, который держит в голове и видео, и сайт, и визуал. Это не частичный подход, а цельная картинка вашего проекта.",
+    "description_2": "Общение живое и небюрократичное: обсуждаем на человеческом языке, быстро согласуем и аккуратно доводим до результата.",
+    "quote": "Качество — это когда относишься к чужому проекту как к своему. С вашими работаю именно так.",
+    "visualization_label": "neVisualization"
+  },
+  "skills": {
+    "section_label": "НЕ НАВЫКИ",
+    "section_title": "не Мой стек",
+    "section_description": "Инструменты, в которых я достаточно глубоко посидел, чтобы собирать рабочие проекты, а не только красивые концепты.",
+    "skill_cards": [
+      {
+        "id": "video",
+        "title": "не Видео",
+        "items": [
+          "Premiere Pro",
+          "After Effects",
+          "CapCut",
+          "DaVinci Resolve"
+        ]
+      },
+      {
+        "id": "code",
+        "title": "не Код",
+        "items": [
+          "React / JS",
+          "Python / Aiogram",
+          "HTML / CSS",
+          "Telegram API"
+        ]
+      },
+      {
+        "id": "design",
+        "title": "не Дизайн",
+        "items": [
+          "Figma",
+          "Photoshop",
+          "Illustrator",
+          "Blender"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "section_id": "contact",
+    "title": "не Пообщаемся?",
+    "description": "Чаще всего я онлайн и отвечаю лично. Напишите, кратко опишите задачу — задам уточняющие вопросы, предложу форматы работы и честно скажу, чем могу быть полезен.",
+    "button_text": "Написать neТельману",
+    "button_link": "https://t.me/your_username"
+  },
+  "footer": {
+    "brand_name": "neTELMAN",
+    "brand_tagline": "neVideo • neCode • neDesign",
+    "links": [
+      {
+        "text": "не Видео",
+        "href": "#video"
+      },
+      {
+        "text": "не Разработка",
+        "href": "#dev"
+      },
+      {
+        "text": "не Дизайн",
+        "href": "#design"
+      }
+    ],
+    "copyright": "© 2025 neTelman. Не формально, но по делу."
+  }
+}
